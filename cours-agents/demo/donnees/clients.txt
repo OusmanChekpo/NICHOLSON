@@ -1,0 +1,5 @@
+CLIENTS ACTIFS
+-------------------------
+C-1042  Boutique Adjara ....... solde 145 000 FCFA (à jour)
+C-2087  Ets Koffi ............. solde 380 000 FCFA (retard 32 jours)
+C-3310  Pharmacie Soleil ...... solde 0 FCFA (nouveau)
